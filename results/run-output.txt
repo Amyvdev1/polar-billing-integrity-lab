@@ -1,0 +1,22 @@
+{
+  "15309_as_reported": {
+    "trials_ending": 1000,
+    "duplicate_cycle_orders": 53,
+    "overcharge_cents": 106000
+  },
+  "15341_as_reported": {
+    "buyers": 500,
+    "retries_blocked_after_decline": 46,
+    "orphaned_redemptions": 46
+  },
+  "15309_guarded": {
+    "trials_ending": 1000,
+    "duplicate_cycle_orders": 0,
+    "overcharge_cents": 0
+  },
+  "15341_guarded": {
+    "buyers": 500,
+    "retries_blocked_after_decline": 0,
+    "orphaned_redemptions": 0
+  }
+}

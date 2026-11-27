@@ -1,0 +1,16 @@
+test_expired_approval_refused (test_approval.ApprovalNegativeTests.test_expired_approval_refused) ... ok
+test_plan_dedupes_items (test_approval.ApprovalNegativeTests.test_plan_dedupes_items) ... ok
+test_reapply_is_noop (test_approval.ApprovalNegativeTests.test_reapply_is_noop) ... ok
+test_self_approval_refused (test_approval.ApprovalNegativeTests.test_self_approval_refused) ... ok
+test_tampered_plan_refused (test_approval.ApprovalNegativeTests.test_tampered_plan_refused) ... ok
+test_agent_cannot_approve_its_own_change (test_lab.AgentBillingChange.test_agent_cannot_approve_its_own_change) ... ok
+test_agent_cannot_widen_an_approved_change (test_lab.AgentBillingChange.test_agent_cannot_widen_an_approved_change) ... ok
+test_duplicate_found_and_guard_prevents (test_lab.Polar15309.test_duplicate_found_and_guard_prevents) ... ok
+test_negative_plain_trial_end_not_flagged (test_lab.Polar15309.test_negative_plain_trial_end_not_flagged) ... ok
+test_decline_blocks_retry_as_reported (test_lab.Polar15341.test_decline_blocks_retry_as_reported) ... ok
+test_negative_paid_redemption_not_orphaned (test_lab.Polar15341.test_negative_paid_redemption_not_orphaned) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
